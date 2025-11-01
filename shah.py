@@ -24,7 +24,7 @@ from typing import Optional
 
 
 # Insert your Telegram bot token here
-bot = telebot.TeleBot('6838193855:AAGS6PmjieczhajO8rIHn9wINP8GneqDzEA')
+bot = telebot.TeleBot('6838193855:AAGhMTSt-LZMrJLg9AZ-LsUpI5mV_3akmK8')
 
 # Insert your admin id here
 admin_id = ["6512242172"]
